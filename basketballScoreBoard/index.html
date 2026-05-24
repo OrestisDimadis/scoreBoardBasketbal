@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basketball Score Board</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitcount+Single+Ink:wght@100..900&family=Happy+Monkey&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Orbitron:wght@400..900&family=Pixelify+Sans:wght@400..700&family=Playwrite+GB+J+Guides:ital@0;1&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    
+    
+    
+    <div class="container2">
+      <div class="background-timer">
+        <div id="time"><h1>TIMER</h1></div>
+        <div id="time2"><h1></h1></div>
+      </div>
+      
+      <div id="background-image"></div>
+     
+      <div class="scoreboardparent">
+        <div class="scoreboard">
+          <h3 class="nameteams">WAREHOUSERS</h3>
+        </div>
+        <div class="score">
+          <h3 class="scorenumber" id="score1"></h3>
+
+        </div>
+
+        <div class="count-btn">
+          <button class="btn" onclick="addOneTeam1()">+1</button>
+          <button class="btn" onclick="addTwoTeam1()">+2</button>
+          <button class="btn" onclick="addThreeTeam1()">+3</button>
+        </div>
+        <div class="count-btn">
+          <button class="btn2" onclick="SubstractOneTeam1()">-1</button>
+          <button class="btn2" onclick="SubstractTwoTeam1()">-2</button>
+          <button class="btn2" onclick="SubstractThreeTeam1()">-3</button>
+        </div>
+      </div>
+      
+      
+
+      <div class="scoreboardparent">
+        <div class="scoreboard">
+          <h3 class="nameteams">OFFICE TIGERS</h3>
+        </div>
+        <div class="score">
+          <h3 class="scorenumber" id="score2">0</h3>
+        </div>
+
+        <div class="count-btn">
+          <button class="btn" onclick="addOneTeam2()">+1</button>
+          <button class="btn" onclick="addTwoTeam2()">+2</button>
+          <button class="btn" onclick="addThreeTeam2()">+3</button>
+        </div>
+        <div class="count-btn">
+          <button class="btn2" onclick="SubstractOneTeam2()">-1</button>
+          <button class="btn2" onclick="SubstractTwoTeam2()">-2</button>
+          <button class="btn2" onclick="SubstractThreeTeam2()">-3</button>
+        </div>
+      </div>
+
+      <footer>
+        <button class="btn" id="reset-btn" onclick="reset()">Reset All</button>
+        <button class="btn" id="pause-timer-btn" onclick="pauseTimer()">Pause Timer</button>
+        <button class="btn" id="start-timer-btn" onclick="startTimer()">Start Timer</button>
+      </footer>
+
+    </div>
+
+
+  </div>
+  
+
+
+  <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,257 @@
+
+body {
+  margin: 0;
+  padding: 0px;
+}
+
+.container {
+  margin: 0px;
+  padding: 0px;
+  display: flex;
+  
+}
+
+.container2 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  flex-wrap: wrap;
+}
+
+
+  
+
+.nameteams {
+  font-weight: bold;
+  opacity: 1;
+  color: black;
+  text-shadow: #a799b7 2px 2px 0px;
+  
+}
+
+.scoreboard {
+  background-color: #ffc2b4;
+  border: 3px solid black;
+  border-radius: 10px;
+  width: 200px;
+  height: 80px;
+  margin-top: 150px;
+  display: flex;
+  flex-direction: column;
+  margin: 0px 75px;
+  position: absolute;
+ 
+
+  
+
+
+
+
+}
+
+.scorenumber {
+  font-size: 100px;
+  font-weight: bold;
+  opacity: 1;
+  color: red;
+  font-family: "Pixelify Sans", sans-serif;
+  font-style: normal;
+  margin-top: 100px;
+  margin-left: 90px;
+  margin-right: 90px;
+  border: 1px solid black;
+  background-color: black;
+  padding: 20px;
+  
+  
+}
+
+.scoreboardparent {
+  display: flex;
+  flex-direction: column;
+  margin-top: 0%;
+  margin-left: 50px;
+  margin-right: 50px;
+  position: relative;
+  
+ 
+  
+}
+
+.score {
+  border: 1px solid black;
+  width: 300px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  padding: 95px 0;
+}
+
+
+.count-btn {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 30px;
+  
+}
+
+
+.btn {
+  background-color: #ffc2b4;
+  border: 1px solid black;
+  border-radius: 20px;
+  width: 100px;
+  height: 60px;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-family: "Orbitron", sans-serif;
+}
+
+.btn:hover {
+  background-color: #9a031e;
+  cursor: pointer;
+  transform: scale(1.1);
+}
+
+.btn2:hover {
+  background-color: #00b4d8;
+  cursor: pointer;
+  transform: scale(1.3);
+}
+
+.btn2 {
+  background-color: #a0cf32;
+  border: 1px solid black;
+  border-radius: 20px;
+  width: 50px;
+  height: 30px;
+  align-items: space-around;
+  justify-content: center;
+  font-weight: bold;
+  font-family: "Orbitron", sans-serif;
+}
+
+
+
+#background-image {
+  position: absolute;
+  background-image: url("images/FS-Basket-League-en.jpg");
+  background-size: cover;
+  height: 100%;
+  width: 100%;
+  opacity: 0.09;
+}
+
+#time {
+  position:absolute;
+  top: 1%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 30px;
+  font-weight: bold;
+  color: black;
+  text-shadow: #a799b7 2px 2px 0px;
+}
+
+#time2 {
+  position:absolute;
+  top: 8%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 30px;
+  font-weight: bold;
+  color: black;
+  text-shadow: #a799b7 2px 2px 0px;
+}
+
+@media (max-width: 821px) {
+  #time, #time2 {
+    position: absolute;
+    top:8%;
+    left: 90%;
+  }
+}
+
+#reset-btn {
+  position: absolute;
+  bottom: 1%;
+  margin-left: 5%;
+  margin-right: 5%;
+}
+
+#pause-timer-btn {
+  position: absolute;
+  bottom: 1%;
+  margin-left: 10%;
+  margin-right: 10%;
+  
+}
+
+#start-timer-btn {
+  position: absolute;
+  bottom: 1%;
+  margin-left: 15%;
+  margin-right: 15%;
+}
+
+
+
+
+  .nameteams {
+    font-size: 16px;
+    margin: 1px;
+  }
+
+  
+.scoreboard {
+  background-color: #ffc2b4;
+  border: 3px solid black;
+  border-radius: 10px;
+  width: 150px;
+  height: 60px;
+  display: flex;
+  align-items: center;     /* Κεντράρει το όνομα κατακόρυφα */
+  justify-content: center;  /* Κεντράρει το όνομα οριζόντια */
+  margin-bottom: 10px;     /* Δίνει μια μικρή απόσταση από το μαύρο κουτί του σκορ */
+}
+  
+.scorenumber {
+  font-size: 100px;
+  font-weight: bold;
+  opacity: 1;
+  color: red;
+  font-family: "Pixelify Sans", sans-serif;
+  font-style: normal;
+  border: 1px solid black;
+  background-color: black;
+  padding: 10px 40px;      
+  margin: 0;               
+}
+  
+  #time {
+    font-size: 20px;
+    top: 5%;
+  }
+  
+  #time2 {
+    font-size: 20px;
+    top: 12%;
+  }
+
+
+
+  
+
+  
+  
+  
+ 
+ 
+
